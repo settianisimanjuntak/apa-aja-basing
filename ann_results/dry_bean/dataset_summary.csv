@@ -1,0 +1,2 @@
+dataset,rows,features,numeric_features,categorical_features,classes,missing_feature_values
+dry_bean,13611,16,16,0,7,0

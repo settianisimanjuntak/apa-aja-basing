@@ -12,10 +12,15 @@ Di Windows PowerShell:
 ```powershell
 py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\jupyter.exe notebook ann_exploration.ipynb
+.\.venv\Scripts\jupyter.exe notebook
 ```
 
-Jalankan sel notebook secara berurutan untuk memuat kedua dataset. Notebook memuat EDA, visualisasi distribusi kelas, pelatihan ANN, evaluasi, dan ekspor hasil ke `ann_results/`. Seed dan proporsi split dapat diubah pada sel konfigurasi di bagian awal notebook.
+Buka dan jalankan sel secara berurutan pada salah satu notebook:
+
+- `dry_bean_classification.ipynb` untuk Dry Bean.
+- `obesity_classification.ipynb` untuk Obesity.
+
+Masing-masing notebook memuat EDA, visualisasi distribusi kelas, pelatihan dan evaluasi ANN, serta menyimpan hasil ke folder terpisah di `ann_results/`. Seed dan proporsi split dapat diubah pada sel konfigurasi notebook.
 
 ## Desain eksperimen
 
@@ -25,4 +30,4 @@ Metrik yang dicatat mencakup akurasi, balanced accuracy, macro-F1, weighted-F1, 
 
 ## Hasil
 
-Setelah notebook dijalankan, `ann_results/` berisi `report.md`, ringkasan dataset dan distribusi kelas, metrik keseluruhan dan per kelas, confusion matrix tiap konfigurasi, serta catatan convergence warning. Hasil yang tercatat berasal dari satu hold-out split dan dapat berubah jika seed diubah; gunakan cross-validation sebelum menyimpulkan performa umum. Klasifikasi dataset obesity ini hanya untuk eksperimen, bukan diagnosis atau saran medis.
+Setelah notebook dijalankan, `ann_results/dry_bean/` dan `ann_results/obesity/` masing-masing berisi laporan, ringkasan dataset dan distribusi kelas, metrik keseluruhan dan per kelas, confusion matrix tiap konfigurasi, serta catatan convergence warning. Hasil yang tercatat berasal dari satu hold-out split dan dapat berubah jika seed diubah; gunakan cross-validation sebelum menyimpulkan performa umum. Klasifikasi dataset obesity ini hanya untuk eksperimen, bukan diagnosis atau saran medis.
