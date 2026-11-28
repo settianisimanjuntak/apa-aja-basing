@@ -1,2 +1,2 @@
 dataset,rows,features,numeric_features,categorical_features,classes,missing_feature_values
-obesity,2111,16,8,8,7,0
+cdc_diabetes,253680,21,21,0,2,0
