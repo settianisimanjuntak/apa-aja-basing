@@ -1,0 +1,12 @@
+{
+  "dry_bean/baseline_64": [
+    "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet."
+  ],
+  "dry_bean/modified_128_64": [],
+  "dry_bean/deep_128_64_32": [],
+  "obesity/baseline_64": [
+    "Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet."
+  ],
+  "obesity/modified_128_64": [],
+  "obesity/deep_128_64_32": []
+}
