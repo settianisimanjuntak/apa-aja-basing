@@ -1,0 +1,6 @@
+{
+  "cdc_diabetes/baseline_64": [],
+  "cdc_diabetes/modified_128_64": [],
+  "cdc_diabetes/deep_128_64_32": [],
+  "cdc_diabetes/tuned_256_128_64": []
+}
